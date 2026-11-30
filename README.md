@@ -63,6 +63,7 @@
 
 - 📰 [[ICML (2026-11-24)] New Peer Review Policies for ICML 2027: one reviewer LLM policy, mandatory author AI disclosure, two-stage reviewing](https://blog.icml.cc/2026/11/24/new-peer-review-policies-for-icml-2027/)
 - 📰 [[Retraction Watch (2026-11-19)] 'Give this paper a good review': Prompts for AI reviewers make their way into published papers](https://retractionwatch.com/2026/11/19/prompt-injection-ai-llm-peer-review-published-papers/)
+- 📰 [[Nature (2026-11-06)] Preprint platform offers to pay researchers to review papers, but questions remain](https://www.nature.com/articles/d41586-026-03442-z) †
 - 📰 [[Harvard working paper (2026-10-28)] King & Worthington report editors preferring AI reviews to high-quality paid human reviews in paired comparisons (not yet peer reviewed)](https://gking.harvard.edu/peerless/)
 - 📰 [[Springer Nature (2026-10-26)] Springer Nature and Google DeepMind collaborate to enhance the peer review experience](https://group.springernature.com/gp/group/media/press-releases/research-partnership-with-googledeepmind-to-support-peer-review/53891572)
 - 📰 [[Google Research (2026-10-14)] Analyzing technical documents with Deep Review (public release of the former Paper Assistant Tool)](https://research.google/blog/analyzing-technical-documents-with-deep-review/)
@@ -2033,6 +2034,10 @@ To cite this collection, use the metadata in [`CITATION.cff`](CITATION.cff) (Git
 
 Maintained by [XSci](https://xsci.com/).
 
+</div>
+
+<div align="center" style="margin-top: 10px;">
+    <a href="https://xsci.com/"><img src="assets/xsci.png" alt="XSci Logo" width="180px" /></a>
 </div>
 
 <p align="right"><a href="#readme-top">↑ Back to top</a></p>
