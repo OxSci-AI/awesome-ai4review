@@ -55,7 +55,7 @@ Source-available products also go here: the code is public, but the licence is n
 
 ### Papers, benchmarks, surveys
 
-Grouped by year (newest first): the year of the arXiv identifier for preprints, the publication year otherwise. **Bold** the title if code is publicly available, and add the `[[code](...)]` link. Add the venue and year in parentheses once the paper is published:
+Grouped by year (newest first): the year of the arXiv identifier if the paper has one; otherwise the year of the published version, or of first release for other preprints and reports. **Bold** the title if code is publicly available, and add the `[[code](...)]` link. Add the venue and year in parentheses once the paper is published:
 
 ```markdown
 - **[Paper Title](https://arxiv.org/abs/XXXX.XXXXX)** (Venue Year)

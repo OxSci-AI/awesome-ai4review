@@ -50,7 +50,7 @@
 
   - **Scope.** AI for the assessment of scholarly work: referee-report generation, desk screening, reviewer assignment, review quality control, rebuttal and meta-review, manuscript verification, and the risks and policies that come with them — across disciplines, journals, conferences and funders. General "AI scientist" systems, generic writing assistants, plagiarism checkers and literature-screening tools for systematic reviews are out of scope unless a component performs a defined review or verification task.
   - **Ordering.** Open-source products are ordered by GitHub star count — an objective, CI-checked popularity signal, not a quality ranking or an endorsement. Products with fewer than 100 stars sit in a collapsed **Emerging projects** section. Closed-source products are listed alphabetically. Papers are grouped by year, newest first.
-  - **Bold** marks papers and resources with publicly available code; check the linked repository for its licence terms. Papers are grouped by the year of the arXiv identifier for preprints and by publication year otherwise; a venue and year in parentheses identify the published version.
+  - **Bold** marks papers and resources with publicly available code; check the linked repository for its licence terms. Papers with an arXiv identifier are grouped by the year of that identifier; all others by the year of the published version, or of first release for other preprints and reports. A venue and year in parentheses identify the published version.
   - **Claims name their evidence.** Descriptions are factual, not promotional (see the [contributing guide](CONTRIBUTING.md)). A claim that AI reviews match or beat human reviews is described by its study design — `vendor evaluation`, `offline benchmark`, `blinded expert comparison`, `field deployment` or `randomized field study` — together with what was compared and on which papers. Vendor- and organiser-reported numbers are labelled as such.
   - **Deployments name their authority.** A live deployment is described by who sees the AI output and who makes the decision, with the venue's or publisher's own source.
   - **Conflicts of interest.** † marks entries affiliated with [XSci](https://xsci.com/), which maintains this list and is itself an AI-review provider. Those entries follow the same inclusion, ordering, format and style rules as every other entry, and changes to them — or to direct comparisons involving them — go through public pull requests.
@@ -67,7 +67,7 @@
 - 📰 [[Harvard working paper (2026-10-28)] King & Worthington report editors preferring AI reviews to high-quality paid human reviews in paired comparisons (not yet peer reviewed)](https://gking.harvard.edu/peerless/)
 - 📰 [[Springer Nature (2026-10-26)] Springer Nature and Google DeepMind collaborate to enhance the peer review experience](https://group.springernature.com/gp/group/media/press-releases/research-partnership-with-googledeepmind-to-support-peer-review/53891572)
 - 📰 [[Google Research (2026-10-14)] Analyzing technical documents with Deep Review (public release of the former Paper Assistant Tool)](https://research.google/blog/analyzing-technical-documents-with-deep-review/)
-- 📰 [[TMLR (2026-10)] Each TMLR submission now receives an AI review of whether its claims are supported by evidence, for action editors to use](https://blog.tmlr.org/2026/adapting-our-processes-to-the-changing-world-of-scientific-publication/)
+- 📰 [[TMLR (2026-10)] Each TMLR submission now receives an AI review of whether its claims are supported by evidence, available to action editors for desk rejections and decisions](https://blog.tmlr.org/2026/adapting-our-processes-to-the-changing-world-of-scientific-publication/)
 - 📰 [[Times Higher Education (2026-10-05)] Grant proposals rejected by 'AI triage' to be reassessed](https://www.timeshighereducation.com/news/grant-proposals-rejected-ai-triage-be-reassessed)
 - 📰 [[arXiv (2026-09-16)] Use and Effects of LLMs in Peer Review: A Randomized Experiment and Survey at ICML 2026](https://arxiv.org/abs/2609.19420)
 - 📰 [[The Transmitter (2026-07-01)] Scientists decry conference's use of hidden prompts to snare AI peer reviews](https://www.thetransmitter.org/publishing/scientists-decry-conferences-use-of-hidden-prompts-to-snare-ai-peer-reviews/)
@@ -484,7 +484,7 @@ _AI used inside a live review process, as documented by the venue, publisher or 
     _Organisers report one labelled AI-generated review for each of 22,977 main-track submissions that entered full review, plus AI discussion summaries; the AI review carried no score and human committees made all decisions._
 
 - [AAAI-27 AI-generated supplementary review](https://aaai.org/conference/aaai/aaai-27/main-technical-track-call/) — AAAI-27 · `announced` · decision-facing supplement
-    _The call continues the pilot: reviewers see the labelled AI review after writing their own, and senior committee members receive AI discussion summaries._
+    _The call continues the pilot: reviewers see the labelled AI review after submitting their own, authors see it at Phase 1 rejection or during author response, and senior committee members receive AI discussion summaries._
 
 - [ICLR Review Feedback Agent](https://blog.iclr.cc/2025/04/15/leveraging-llm-feedback-to-enhance-review-quality/) — ICLR 2025 · `piloted` · reviewer-facing
     [[paper](https://arxiv.org/abs/2504.09737)]
@@ -525,7 +525,7 @@ _AI used inside a live review process, as documented by the venue, publisher or 
     _Area chairs received a flag when two detectors both classed a review as wholly AI-generated, as one input to review-quality assessment; references were machine-checked and humans verified flagged ones before desk rejection._
 
 - [CVPR official LLM assistant](https://cvpr.thecvf.com/Conferences/2027/ReviewerGuidelines) — CVPR 2027 · `announced` · reviewer-facing
-    _Reviewer guidelines provide an optional official LLM assistant inside OpenReview and ban all other LLM use; they also describe LLM-supported review-quality checks and rebuttal summaries._
+    _Reviewer guidelines provide an optional official LLM assistant inside OpenReview, the only LLM that may be given paper or review content; they also describe LLM-supported review-quality checks and rebuttal summaries._
 
 - [Agents4Science](https://agents4science.stanford.edu) — 2025 · `piloted` · AI as first-round reviewer
     [[paper](https://arxiv.org/abs/2511.15534)]
@@ -1432,8 +1432,9 @@ _Methods for screening submissions, matching reviewers, checking review quality,
 
 #### 🗓️ 2023
 
-- **[ARIES: A Corpus of Scientific Paper Edits Made in Response to Peer Reviews](https://arxiv.org/abs/2306.12587)**
+- **[ARIES: A Corpus of Scientific Paper Edits Made in Response to Peer Reviews](https://arxiv.org/abs/2306.12587)** (ACL 2024)
     [[code](https://github.com/allenai/aries)]
+    [[published](https://aclanthology.org/2024.acl-long.377/)]
 
 - [Exploring Jiu-Jitsu Argumentation for Writing Peer Review Rebuttals](https://arxiv.org/abs/2311.03998) (EMNLP 2023)
 
@@ -1786,7 +1787,7 @@ _Current and recent policies on what reviewers may do with AI, by venue and edit
     _Policy A bans all LLM use; Policy B allows privacy-compliant LLMs for understanding papers and polishing reviews._
 
 - [ICLR 2027 policy on LLM use for reviews and meta-reviews](https://iclr.cc/Conferences/2027/AIPolicyForReviewers) (2027 edition)
-    _Reviewers must disclose AI use; if an LLM generates or edits any part of a review or meta-review, they must provide their original self-written assessment and the LLM inputs._
+    _Reviewers must disclose AI use; if an LLM generates or edits any part of a review or meta-review, they must provide their original self-written assessment and any LLM interactions._
 
 - [Policies on LLM Usage at ICLR 2026](https://blog.iclr.cc/2025/08/26/policies-on-large-language-model-usage-at-iclr-2026/) (2025-08-26)
     _Requires disclosure of LLM use by authors and reviewers; hidden prompt injection is treated as collusion._
@@ -1802,7 +1803,7 @@ _Current and recent policies on what reviewers may do with AI, by venue and edit
 
 - [CVPR 2027 Reviewer Guidelines](https://cvpr.thecvf.com/Conferences/2027/ReviewerGuidelines) (2027 edition)
     [[2026 edition](https://cvpr.thecvf.com/Conferences/2026/ReviewerGuidelines)]
-    _Only the official optional LLM assistant in OpenReview may be used; all other LLMs are banned._
+    _Only the official optional LLM assistant in OpenReview may be given paper or review content. Other LLMs are prohibited, except for background research or short-phrase clarity checks that share no such content, and LLM-based grammar checkers._
 
 - [ACL Rolling Review Reviewer Guidelines](https://aclrollingreview.org/reviewerguidelines) (updated for the 2026-10 cycle)
     _AI may paraphrase a review but not draft it; no uploads to non-private tools; reviewers should report hidden prompts._
@@ -1811,7 +1812,7 @@ _Current and recent policies on what reviewers may do with AI, by venue and edit
 
 - [Elsevier: Generative AI policies for journals](https://www.elsevier.com/about/policies-and-standards/generative-ai-policies-for-journals) (updated 2026-06)
     [[blog](https://www.elsevier.com/connect/using-ai-in-peer-review-with-confidence)]
-    _Reviewers should not upload a submitted manuscript or any part of it into an AI tool. Private AI tools may support report language, structure or background literature search; use must be disclosed in the report, except basic spelling and grammar checks._
+    _Reviewers must not upload a submitted manuscript, or any information from it, into any AI tool, private ones included. Private AI tools may support report language, structure or background literature search; use must be disclosed in the report, except basic spelling, grammar and punctuation checks._
 
 - [Nature Portfolio: Artificial Intelligence editorial policy](https://www.nature.com/nature-portfolio/editorial-policies/ai) (checked 2026-11)
     _Asks peer reviewers not to upload manuscripts into generative AI tools and to declare any AI support._
@@ -1820,7 +1821,7 @@ _Current and recent policies on what reviewers may do with AI, by venue and edit
     _Prohibits uploading unpublished manuscripts to AI tools._
 
 - [Taylor & Francis: AI Policy](https://taylorandfrancis.com/our-policies/ai-policy/) (checked 2026-11)
-    _Reviewers must not generate reports with AI or upload manuscripts; language improvement is allowed._
+    _Reviewers must not use AI to generate review reports, or upload unpublished manuscripts or proposals — including associated files, images or information — into generative AI tools; improving review language is allowed._
 
 - [JAMA Network: Guidance for Authors, Peer Reviewers, and Editors on Use of AI, Language Models, and Chatbots](https://jamanetwork.com/journals/jama/fullarticle/2807956) (2023-07-27)
     _Reviewers may not enter manuscript or review text into chatbots; permitted use must be disclosed._
