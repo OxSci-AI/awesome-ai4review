@@ -1,0 +1,71 @@
+name: Suggest a resource
+description: Suggest a product, deployment, paper, benchmark, policy, or event for the list
+title: "[Suggestion] "
+labels: ["suggestion"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Resource name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Primary link (homepage / arXiv / DOI / GitHub / official policy page)
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Product (open-source)
+        - Product (closed-source)
+        - Live deployment
+        - Survey or perspective
+        - Benchmark or dataset
+        - Paper (review generation)
+        - Paper (evaluation & human-AI collaboration)
+        - Paper (editorial workflow)
+        - Paper (manuscript verification)
+        - Paper (risks, bias & integrity)
+        - Policy or guideline
+        - Peer review foundations
+        - Workshop or event
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs on the list
+      description: One or two factual sentences. Include the code link if open-source.
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Your affiliation with the resource
+      description: e.g. author, maintainer, employee, investor, user, none. Affiliated submissions are welcome — they just follow the same rules as everything else.
+    validations:
+      required: true
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: How are performance claims supported?
+      options:
+        - No performance claims made
+        - Vendor or author evaluation (self-reported)
+        - Offline benchmark (paper-reported)
+        - Blinded expert comparison
+        - Field deployment (organiser-reported)
+        - Randomized field study
+    validations:
+      required: true
+  - type: input
+    id: license
+    attributes:
+      label: License (open-source resources)
+      description: e.g. MIT, Apache-2.0. Leave blank for closed-source products, papers, or policies.
+    validations:
+      required: false

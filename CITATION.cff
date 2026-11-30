@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this list in your research, please cite it as below."
+type: dataset
+title: "Awesome AI4Review: Curated Systems, Benchmarks, and Papers on AI for Scholarly Peer Review"
+authors:
+  - family-names: "Zhang"
+    given-names: "Dell"
+repository-code: "https://github.com/OxSci-AI/awesome-ai4review"
+license: Apache-2.0
+date-released: 2026-11-30
