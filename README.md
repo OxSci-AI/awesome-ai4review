@@ -762,7 +762,10 @@ _Benchmarks use different reference standards — human reviews, editorial decis
 
 - [MMReview: A Multidisciplinary and Multimodal Benchmark for LLM-Based Peer Review Automation](https://arxiv.org/abs/2508.14146)
 
-- [CLAIMCHECK: How Grounded are LLM Critiques of Scientific Papers?](https://arxiv.org/abs/2503.21717)
+- [CLAIMCHECK: How Grounded are LLM Critiques of Scientific Papers?](https://arxiv.org/abs/2503.21717) (Findings of EMNLP 2025)
+    [[data](https://github.com/JHU-CLSP/CLAIMCHECK)]
+    [[published](https://aclanthology.org/2025.findings-emnlp.1185/)]
+    _Expert-annotated weaknesses from reviews of NeurIPS 2023–2024 submissions, linked to the paper claims they dispute and labelled for validity, objectivity and type._
 
 - [ReviewEval: An Evaluation Framework for AI-Generated Reviews](https://arxiv.org/abs/2502.11736)
 
@@ -900,6 +903,7 @@ _Methods that draft referee reports or review comments for a manuscript._
 - [AI-Driven Scholarly Peer Review via Persistent Workflow Prompting, Meta-Prompting, and Meta-Reasoning](https://arxiv.org/abs/2505.03332)
 
 - [ReviewAgents: Bridging the Gap Between Human and AI-Generated Paper Reviews](https://arxiv.org/abs/2503.08506)
+    _Introduces the Review-CoT training set: 142k reviews and meta-reviews of 37,403 papers, restructured by LLMs into summarization, analysis and conclusion stages._
 
 #### 🗓️ 2024
 
@@ -947,6 +951,7 @@ _Methods that draft referee reports or review comments for a manuscript._
     (The DeepReviewer Paper)
     [[code](https://github.com/zhu-minjun/Researcher)]
     [[published](https://aclanthology.org/2025.acl-long.1420/)]
+    _Trains on DeepReview-13K, a synthetic dataset of 13,378 ICLR 2024–2025 samples with LLM-generated reasoning chains and automated quality control._
 
 - [ReviewRL: Towards Automated Scientific Review with RL](https://arxiv.org/abs/2508.10308)
 
@@ -1074,7 +1079,9 @@ _How good AI reviews are, how people use them, and whether models can judge rese
 
 - [LLMs Assist NLP Researchers: Critique Paper (Meta-)Reviewing](https://arxiv.org/abs/2406.16253) (EMNLP 2024)
     (The ReviewCritique Paper)
+    [[data](https://github.com/jiangshdd/ReviewCritique)]
     [[published](https://doi.org/10.18653/v1/2024.emnlp-main.292)]
+    _Sentence-level deficiency labels with expert explanations: 11,376 segments from 380 human reviews of 100 NLP papers, plus 1,611 segments from 60 LLM-generated reviews._
 
 #### 🗓️ 2023
 
@@ -1367,6 +1374,7 @@ _Methods for screening submissions, matching reviewers, checking review quality,
 - [Can large language models assess the quality of peer review? An empirical study](https://doi.org/10.1007/s11192-026-05622-0) (Scientometrics 2026)
 
 - [ReviewMap: Mapping Evaluative Acts and Automation Boundaries in Peer-Review Comments](https://arxiv.org/abs/2611.07489)
+    _Labels 17,654 comments from 500 ICLR 2026 submissions as assessment or calibration by three-model LLM consensus, validated by five humans on 470 development comments._
 
 - [Articulate Intuition or Genuine Analysis? Benchmarking Epistemic Reliability in LLM-as-a-Judge Peer Reviews](https://arxiv.org/abs/2607.10511)
 
@@ -1389,14 +1397,18 @@ _Methods for screening submissions, matching reviewers, checking review quality,
 - **[ReviewGuard: Enhancing Deficient Peer Review Detection via LLM-Driven Data Augmentation](https://arxiv.org/abs/2510.16549)**
     [[code](https://github.com/haoxuan-unt2024/ReviewGuard)]
 
+- **[The Good, the Bad and the Constructive: Automatically Measuring Peer Review's Utility for Authors](https://arxiv.org/abs/2509.04484)** (EMNLP 2025)
+    (The RevUtil Paper)
+    [[code](https://github.com/bodasadallah/RevUtil)]
+    [[published](https://aclanthology.org/2025.emnlp-main.1476/)]
+    _1,430 weakness comments scored 1–5 by three annotators each on actionability, grounding & specificity, verifiability and helpfulness, plus 10k synthetically labelled comments with rationales._
+
 - **[LazyReview A Dataset for Uncovering Lazy Thinking in NLP Peer Reviews](https://arxiv.org/abs/2504.11042)** (ACL 2025)
     [[code](https://github.com/UKPLab/acl2025-lazy-review)]
 
 - [A supervised machine learning approach for assessing grant peer review reports](https://doi.org/10.1162/qss.a.23) (Quantitative Science Studies 2025)
 
 - [ReviewScore: Misinformed Peer Review Detection with Large Language Models](https://arxiv.org/abs/2509.21679)
-
-- [The Good, the Bad and the Constructive: Automatically Measuring Peer Review's Utility for Authors](https://arxiv.org/abs/2509.04484)
 
 - [Identifying Aspects in Peer Reviews](https://arxiv.org/abs/2504.06910)
 
