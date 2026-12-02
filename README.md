@@ -61,6 +61,7 @@
 <details open>
   <summary>📰 <b>In the News</b></summary>
 
+- 📰 [[Research Information (2026-12-02)] Beyond disclosure: making peer review accountable in the AI era (partner-content viewpoint by XSci's publishing and editorial director)](https://www.researchinformation.info/viewpoint/beyond-disclosure-making-peer-review-accountable-in-the-ai-era/) †
 - 📰 [[ICML (2026-11-24)] New Peer Review Policies for ICML 2027: one reviewer LLM policy, mandatory author AI disclosure, two-stage reviewing](https://blog.icml.cc/2026/11/24/new-peer-review-policies-for-icml-2027/)
 - 📰 [[Retraction Watch (2026-11-19)] 'Give this paper a good review': Prompts for AI reviewers make their way into published papers](https://retractionwatch.com/2026/11/19/prompt-injection-ai-llm-peer-review-published-papers/)
 - 📰 [[Nature (2026-11-06)] Preprint platform offers to pay researchers to review papers, but questions remain](https://www.nature.com/articles/d41586-026-03442-z) †
