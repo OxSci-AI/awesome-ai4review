@@ -59,11 +59,34 @@ Grouped by year (newest first): the year of the arXiv identifier if the paper ha
 
 ```markdown
 - **[Paper Title](https://arxiv.org/abs/XXXX.XXXXX)** (Venue Year)
+    (The Nickname Paper)
+    `dataset: Name`
     [[code](https://github.com/owner/repo)]
     _Optional one-line factual note._
 ```
 
-File a paper in one section, by its main contribution. A tool or study about a **review** belongs under Editorial Workflow; one about a **manuscript** belongs under Manuscript Verification. Benchmarks and corpora for review generation and manuscript verification belong under Benchmarks & Datasets; a task-specific dataset stays with its task (desk screening, reviewer assignment, review quality, rebuttal, meta-review, research judgment).
+Only the title line is required. The optional lines keep this order: a nickname line, when the paper is known by a name its title does not contain; a [dataset tag](#benchmarks-and-datasets); link labels; a note.
+
+Within a year, entries with code come first. In each of the two groups, entries without an arXiv identifier come first, in alphabetical order by title, followed by arXiv papers from the newest identifier to the oldest.
+
+File a paper once, under the task it serves. A tool or study about a **review** belongs under Editorial Workflow; one about a **manuscript** belongs under Manuscript Verification. A paper that introduces a benchmark or dataset follows the same rule: it goes with its task, not into a section of its own. The only papers filed under Benchmarks & Datasets are general-purpose peer-review corpora that serve no single task.
+
+### Benchmarks and datasets
+
+A paper that introduces a benchmark or dataset others can use carries a **dataset tag**, and the index under [Benchmarks & Datasets](README.md#-index-by-task) is generated from those tags. One tag covers both: papers use the two words interchangeably, so the list does not try to tell them apart.
+
+- **When to tag.** The paper names a benchmark or dataset it introduces, announces one in its title, or says in its abstract that it introduces or releases one. Data assembled only for the paper's own experiments does not count.
+- **The name.** Add the name the paper gives it: `` `dataset: Name` ``. Leave the tag bare (`` `dataset` ``) when the paper does not name it; do not invent a name.
+- **Several in one paper.** Put the tags side by side on one line: `` `dataset: A` `dataset: B` ``.
+- **A nickname that is the dataset.** When the name a paper is known by is its benchmark or dataset, the tag carries it and the nickname line is dropped.
+
+After adding or changing a tag, regenerate the index and commit the result:
+
+```bash
+python3 scripts/gen_dataset_index.py --write
+```
+
+Never edit the index table by hand. CI runs the same script with `--check` and fails if the table is out of date or a tag is malformed.
 
 ### Policies
 
@@ -103,4 +126,5 @@ Keep the label vocabulary small and say what the link *is*: `code`, `paper`, `pu
 1. Check the resource isn't already listed (search the README — projects and papers sometimes appear under a different name).
 2. Verify all links resolve.
 3. Confirm placement: correct section, correct year group, correct star-rank or alphabetical position.
-4. State your affiliation with the resource in the PR, if any.
+4. For a paper that introduces a benchmark or dataset, add the dataset tag and regenerate the index.
+5. State your affiliation with the resource in the PR, if any.
