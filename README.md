@@ -409,6 +409,11 @@ _Hosted or proprietary products, **alphabetical within each group** — the orde
    [[docs](https://www.prophy.ai/referee-finder/)]
    _Finds candidate reviewers for a manuscript or proposal by semantic matching, with conflict-of-interest filters and an API._
 
+-  [Reviewer.ly](https://reviewerly.ca)
+   [[docs](https://reviewerly.ca/products/)]
+   [[paper](https://doi.org/10.1145/3627673.3679081)]
+   _Suite for editors and funders: reviewer matching (PeerFect), conflict-of-interest checks (PeerClear), review-quality scoring (PeeriScope), review-claim verification (Peerispect) and acceptance prediction (Peerevue)._
+
 -  [ScholarOne Editor AI Console](https://www.silverchair.com/ai-lab/editor-ai-console/)
    _Silverchair's optional ScholarOne Manuscripts extension that analyzes submissions against journal aims and scope using editor-editable prompts._
 
@@ -1294,12 +1299,14 @@ _Methods for screening submissions, matching reviewers, checking review quality,
 
 #### 🗓️ 2025
 
+- **[exHarmony: Authorship and Citations for Benchmarking the Reviewer Assignment Problem](https://arxiv.org/abs/2502.07683)** (ECIR 2025)
+    [[code](https://github.com/Reviewerly-Inc/exHarmony)]
+    [[data](https://huggingface.co/datasets/Reviewerly/exHarmony)]
+
 - [AI in peer review: can artificial intelligence be an ally in reducing gender and geographical gaps in peer review? A randomized trial](https://doi.org/10.1186/s41073-025-00182-y) (Research Integrity and Peer Review 2025)
     _GPT-4o suggested mainly male, high-income-country reviewers unless diversity was explicitly prompted._
 
 - [FRONTIER-RevRec: A Large-scale Dataset for Reviewer Recommendation](https://arxiv.org/abs/2510.16597)
-
-- [exHarmony: Authorship and Citations for Benchmarking the Reviewer Assignment Problem](https://arxiv.org/abs/2502.07683)
 
 #### 🗓️ 2024
 
@@ -1316,6 +1323,8 @@ _Methods for screening submissions, matching reviewers, checking review quality,
     [[code](https://github.com/niharshah/goldstandard-reviewer-paper-match)]
 
 - [Counterfactual Evaluation of Peer-Review Assignment Policies](https://arxiv.org/abs/2305.17339)
+
+- [Reviewer assignment problem: A scoping review](https://arxiv.org/abs/2305.07887)
 
 - [No more Reviewer #2: Subverting Automatic Paper-Reviewer Assignment using Adversarial Learning](https://arxiv.org/abs/2303.14443)
 
@@ -1342,13 +1351,16 @@ _Methods for screening submissions, matching reviewers, checking review quality,
     [[code](https://github.com/OpenLAIR/PremiseCheck)]
     _Introduces the ReviewFact benchmark of factual errors in human and AI review comments._
 
+- **[Peerify: Benchmarking Peer-Review Claim Verification](https://arxiv.org/abs/2609.25046)** (EMNLP 2026 Industry)
+    [[code](https://github.com/Reviewerly-Inc/Peerify)]
+
+- **[Judging a Review by its Cover: A Reliability Analysis of LLM-based Peer Review Evaluation Metrics](https://arxiv.org/abs/2609.23264)** (CIKM 2026)
+    [[code](https://github.com/Reviewerly-Inc/llm_judge_reliability_analysis)]
+
 - **[TADDLE: A Tool-Augmented Agent for Detecting Deficient LLM-Generated Peer Reviews](https://arxiv.org/abs/2605.26911)**
     [[code](https://github.com/AquariusAQ/TADDLE)]
 
-- **[PeeriScope: A Multi-Faceted Framework for Evaluating Peer Review Quality](https://arxiv.org/abs/2604.24071)** (TheWebConf 2026 Demo)
-    [[code](https://github.com/Reviewerly-Inc/Peeriscope)]
-
-- **[Peerispect: Claim Verification in Scientific Peer Reviews](https://arxiv.org/abs/2604.17667)**
+- **[Peerispect: Claim Verification in Scientific Peer Reviews](https://arxiv.org/abs/2604.17667)** (SIGIR 2026 Demo)
     [[code](https://github.com/Reviewerly-Inc/Peerispect)]
     _Extracts check-worthy claims from reviews and verifies them against the manuscript as supported, partially supported, contradicted or undetermined._
 
@@ -1356,11 +1368,10 @@ _Methods for screening submissions, matching reviewers, checking review quality,
 
 - [ReviewMap: Mapping Evaluative Acts and Automation Boundaries in Peer-Review Comments](https://arxiv.org/abs/2611.07489)
 
-- [Peerify: Benchmarking Peer-Review Claim Verification](https://arxiv.org/abs/2609.25046)
-
-- [Judging a Review by its Cover: A Reliability Analysis of LLM-based Peer Review Evaluation Metrics](https://arxiv.org/abs/2609.23264) (CIKM 2026)
-
 - [Articulate Intuition or Genuine Analysis? Benchmarking Epistemic Reliability in LLM-as-a-Judge Peer Reviews](https://arxiv.org/abs/2607.10511)
+
+- [PeeriScope: A Multi-Faceted Framework for Evaluating Peer Review Quality](https://arxiv.org/abs/2604.24071) (TheWebConf 2026 Demo)
+    [[docs](https://github.com/Reviewerly-Inc/Peeriscope)]
 
 - [Reviewing the Reviewer: LLM-Assisted Reviewer Feedback Generation for Guideline Compliance](https://arxiv.org/abs/2602.10118) (EMNLP 2026)
 
@@ -1369,6 +1380,11 @@ _Methods for screening submissions, matching reviewers, checking review quality,
 - [Is Peer Review Really in Decline? Analyzing Review Quality across Venues and Time](https://arxiv.org/abs/2601.15172) (EMNLP 2026)
 
 #### 🗓️ 2025
+
+- **[RottenReviews: Benchmarking Review Quality with Human and LLM-Based Judgments](https://doi.org/10.1145/3746252.3761506)** (CIKM 2025)
+    [[code](https://github.com/Reviewerly-Inc/RottenReviews)]
+    [[data](https://huggingface.co/datasets/Reviewerly/RottenReviews)]
+    _Benchmark of 15,000+ submissions from four venues with reviewer profiles; 700+ paper-review pairs are expert-annotated on 13 review-quality dimensions._
 
 - **[ReviewGuard: Enhancing Deficient Peer Review Detection via LLM-Driven Data Augmentation](https://arxiv.org/abs/2510.16549)**
     [[code](https://github.com/haoxuan-unt2024/ReviewGuard)]
@@ -1698,7 +1714,7 @@ _Detection studies estimate AI involvement under specific assumptions: corpus-le
 
 #### 🗓️ 2026
 
-- **[PeerPrism: Peer Evaluation Expertise vs Review-writing AI](https://arxiv.org/abs/2604.14513)**
+- **[PeerPrism: Peer Evaluation Expertise vs Review-writing AI](https://arxiv.org/abs/2604.14513)** (SIGIR 2026)
     [[code](https://github.com/Reviewerly-Inc/PeerPrism)]
 
 - [PeerReveal: Learning to Generalize in AI Peer Review Detection](https://arxiv.org/abs/2611.33555)
